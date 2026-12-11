@@ -1,1 +1,2 @@
-this is my python project for fun and enjoy where used jupyter notebook.
+##this is my python project for fun and enjoy.
+where used jupyter notebook.
